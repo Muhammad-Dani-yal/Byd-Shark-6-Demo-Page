@@ -1,0 +1,46 @@
+.stats-bar {
+  background: #fff;
+  border-bottom: 1px solid #e6e6e6;
+  border-top: 4px solid #e3001b;
+  color: #111;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.stat {
+  padding: 34px 24px;
+  text-align: center;
+}
+
+.stat + .stat {
+  border-left: 1px solid #e2e2e2;
+}
+
+.stat span {
+  color: #777;
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.stat strong {
+  display: block;
+  font-size: clamp(28px, 4vw, 52px);
+  margin: 8px 0;
+}
+
+.stat p {
+  color: #555;
+  margin: 0;
+}
+
+@media (max-width: 980px) {
+  .stats-bar {
+    grid-template-columns: 1fr;
+  }
+
+  .stat + .stat {
+    border-left: 0;
+    border-top: 1px solid #e2e2e2;
+  }
+}

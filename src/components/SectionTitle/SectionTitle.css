@@ -1,0 +1,17 @@
+.section-title {
+  margin: 0 auto 34px;
+  max-width: 940px;
+  text-align: center;
+}
+
+.section-title h2 {
+  font-size: clamp(30px, 4.4vw, 58px);
+  font-weight: 600;
+  line-height: 1.08;
+  margin: 10px 0 0;
+}
+
+.section-title p {
+  color: #616161;
+  line-height: 1.7;
+}
